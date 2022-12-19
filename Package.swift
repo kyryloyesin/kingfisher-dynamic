@@ -5,15 +5,12 @@ let package = Package(
     name: "Kingfisher",
     platforms: [.iOS(.v12), .macOS(.v10_14), .tvOS(.v12), .watchOS(.v5)],
     products: [
-        .library(name: "Kingfisher", type: .dynamic, targets: ["Kingfisher"])
+        .library(name: "Kingfisher_Shelfwise", type: .static, targets: ["Kingfisher_Shelfwise"])
     ],
     targets: [
         .target(
-            name: "Kingfisher",
-            path: "Sources",
-            swiftSettings: [.unsafeFlags([
-                "-enable-library-evolution",
-            ])]
+            name: "Kingfisher_Shelfwise",
+            path: "Sources"
         )
     ]
 )

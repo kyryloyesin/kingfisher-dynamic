@@ -27,7 +27,8 @@
 import Foundation
 
 // Represents the delegate object of downloader session. It also behave like a task manager for downloading.
-@objc(KFSessionDelegate) // Fix for ObjC header name conflicting. https://github.com/onevcat/Kingfisher/issues/1530
+#warning("For Kingfisher-Shelfwise fork we don't want to expose any pure ObjC class to avoid namespace collision")
+//@objc(KFSessionDelegate) // Fix for ObjC header name conflicting. https://github.com/onevcat/Kingfisher/issues/1530
 open class SessionDelegate: NSObject {
 
     typealias SessionChallengeFunc = (
